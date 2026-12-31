@@ -1,4 +1,7 @@
 # Survey Basket — frontend demo
+
+> **Note on e-mail:** this demo runs on a free hosting plan that cannot send e-mail, so the sign-up confirmation link never arrives. Use the demo login below instead of registering.
+
 **Live:** https://ziadhanii.github.io/survey-basket-web-demo/
 
 
