@@ -4,6 +4,9 @@
 
 **Live:** https://ziadhanii.github.io/survey-basket-web-demo/
 
+**Demo login:** `demo@ziadhanii.dev` / `Demo@12345` — a plain member account, so it can browse and vote on the open polls but cannot create or edit anything.
+
+
 
 This is a **static demo build** of the Survey Basket frontend, published so the interface can be
 looked at without a server. It is not a production deployment.
