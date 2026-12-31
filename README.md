@@ -1,4 +1,6 @@
 # Survey Basket — frontend demo
+**Live:** https://ziadhanii.github.io/survey-basket-web-demo/
+
 
 This is a **static demo build** of the Survey Basket frontend, published so the interface can be
 looked at without a server. It is not a production deployment.
